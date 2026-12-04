@@ -1,0 +1,15 @@
+import React from 'react'
+
+function product() {
+  return (
+    <div className='text-white'>
+
+      <div className='w-full h-96 bg-zinc-800'>
+
+
+      </div>
+    </div>
+  )
+}
+
+export default product
